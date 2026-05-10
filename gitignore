@@ -1,0 +1,5 @@
+# Nunca suba o .env para o repositório
+.env
+
+# Arquivos gerados
+release-notes-*.md
